@@ -29,3 +29,4 @@ docs/resume/build/*.html
 
 # 个人简历与面试材料（含个人信息，只留本地，绝不入库）
 docs/resume/
+docs/keytech/
